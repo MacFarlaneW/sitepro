@@ -86,6 +86,7 @@ const imageNames = [
   "9782210112544-g.jpg",
   "9782226491657.jpg",
   "9782234088764-001-T.jpeg",
+  "9782226490230-j.jpg",
   "9782380155327_0_536_0_75.jpg",
   "9782385514181.jpg",
   "agoty-beaux-arts-paris-editions.png",
