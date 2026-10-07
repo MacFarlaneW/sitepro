@@ -97,7 +97,9 @@ const imageNames = [
   "813Xls4blmL._SL1500_.jpg",
   "sciences-bulles-2023DEF.PNG",
   "sciences-bulles.PNG",
-  "Une-journee-particuliere-du-Profeeur-Pasteur.jpg"
+  "Une-journee-particuliere-du-Profeeur-Pasteur.jpg",
+  "Mathematique-des-tubes.jpg",
+  "Il-etait-7-fois-l-Univers.jpg"
 ];
 
 // Nombre d'images à afficher (ici toutes, à changer au besoin)
