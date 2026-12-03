@@ -99,7 +99,8 @@ const imageNames = [
   "sciences-bulles.PNG",
   "Une-journee-particuliere-du-Profeeur-Pasteur.jpg",
   "Mathematique-des-tubes.jpg",
-  "Il-etait-7-fois-l-Univers.jpg"
+  "Il-etait-7-fois-l-Univers.jpg",
+  "Les-maths-a-l-usage-de-ceux-qui-s-en-mefient.jpg"
 ];
 
 // Nombre d'images à afficher (ici toutes, à changer au besoin)
